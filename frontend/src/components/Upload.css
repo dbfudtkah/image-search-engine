@@ -1,0 +1,50 @@
+.upload-container {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.upload-container h2 {
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.upload-area {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 150px;
+  border: 2px dashed #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  transition: all 0.2s;
+}
+
+.upload-area:hover {
+  border-color: #667eea;
+  background-color: #f0f2ff;
+}
+
+.file-input {
+  display: none;
+}
+
+.upload-label {
+  cursor: pointer;
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+  user-select: none;
+}
+
+.upload-status {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #e3f2fd;
+  border-left: 4px solid #2196f3;
+  border-radius: 4px;
+  font-size: 13px;
+  color: #1565c0;
+}
